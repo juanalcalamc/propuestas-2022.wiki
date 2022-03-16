@@ -1,10 +1,10 @@
-maría Fernanda puerta cuadros
+María Fernanda puerta cuadros
 
 
-jhorlandis hoyos blancos
+Jhorlandis hoyos blancos
 
 
 Isaura Pérez herazo
 
  
-juan Carlos Alcalá martinez 
+Juan Carlos Alcalá martinez 
