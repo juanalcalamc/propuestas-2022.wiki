@@ -5,8 +5,16 @@ Practica ejercicio.
 
 
 El cómo es importante para comer sano. 
+
+
 Bebe siempre agua. 
+
+
 Come grasas solo si son buenas. 
+
+
 Reduce el consumo de azúcar y sal. 
+
 Aumenta el consumo de frutas y verduras. 
+
 Come cereales integrales.
