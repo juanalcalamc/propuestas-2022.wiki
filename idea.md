@@ -1,3 +1,4 @@
 ### idea principal 
-las buena alimentación
+la buena alimentación
 ### ideas secundarias  
+
