@@ -1,1 +1,1 @@
-![](https://github.com/juanalcalamc/propuestas-2022/blob/main/diagrama%20declases.drawio%20(1).png)
+![](https://github.com/juanalcalamc/propuestas-2022/blob/main/diagrama%20declases.drawio%20(2).png)
