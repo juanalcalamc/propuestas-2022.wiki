@@ -1,0 +1,1 @@
+[diagrama](https://github.com/juanalcalamc/propuestas-2022/blob/main/diagrama%20declases.drawio.png)
