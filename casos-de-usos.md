@@ -1,1 +1,1 @@
-actores
+![](https://github.com/juanalcalamc/propuestas-2022/blob/main/Untitled%20Diagram.drawio.png)
