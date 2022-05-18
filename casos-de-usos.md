@@ -1,1 +1,1 @@
-![](https://github.com/juanalcalamc/propuestas-2022/blob/main/yaoi.png)
+![](https://github.com/juanalcalamc/propuestas-2022/blob/main/yeadrogas.png)
