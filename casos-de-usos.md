@@ -1,1 +1,1 @@
-.
+![](https://github.com/juanalcalamc/propuestas-2022/blob/main/porno%20gay.drawio.png)
